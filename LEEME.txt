@@ -1,0 +1,6 @@
+RIUDECOLS — versión de pruebas, actos I–III
+Sube index.html, data.js y la carpeta assets al nivel raíz de un repositorio GitHub. Settings > Pages > Deploy from a branch > main > / (root). Abre la URL publicada en la tablet.
+Admin: botón engranaje, PIN 0712. Permite saltar actos, desbloquear archivos y reiniciar. El progreso es local al navegador. No es un control de seguridad real: el código contiene las soluciones de desbloqueo. No compartir el repositorio con jugadores. GitHub Pages puede exponer archivos incluso si el juego los oculta.
+Pendientes: acto IV y votación; cotejo visual de imágenes y copias físicas; P19 consultar papel; incorporar fotografías originales de la cámara de Clara al archivo ORFEO (no confundir con P57). P54 ajustado al PDF P01, total 455 EUR. No usar como versión definitiva hasta probar partida completa.
+
+V2: capturas PNG incorporadas en P02, P04, P07, P08, P09, P19, P20, P24, P25, P30, P33, P36, P39, P42, P50 y P56. Para sustituirlas, conservar nombre y extensión. P48 y archivos cifrados conservan su formato. P45 conserva texto por discrepancia de universidad en la captura disponible.
